@@ -87,6 +87,16 @@ export type SiteConfig = {
     description: string;
     bullets: string[];
   };
+  login: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    audience: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailHint: string;
+    trustPoints: string[];
+  };
   heroMetrics: SiteMetric[];
   showcase: {
     eyebrow: string;
@@ -213,6 +223,20 @@ export const SITE_CONFIG: SiteConfig = {
       "Model members, tiers, perks, and activity history",
       "Grant community access after successful payment",
       "Replace the starter surface with your member hub"
+    ]
+  },
+  "login": {
+    "eyebrow": "Member circle login",
+    "title": "Make joining the private community feel like entering the product, not a utility step.",
+    "description": "Sign in to reach member posts, events, perks, and the weekly rhythm that keeps the subscription valuable.",
+    "audience": "Creators and members paying for belonging, perks, and archive access",
+    "emailLabel": "Member email",
+    "emailPlaceholder": "member@community.com",
+    "emailHint": "Use the email linked to your community membership or paid tier.",
+    "trustPoints": [
+      "The login page can reinforce belonging before members even enter the archive.",
+      "Private posts, live sessions, and perks stay tied to one recurring membership account.",
+      "New buyers can move from checkout into welcome rituals without a separate onboarding tool."
     ]
   },
   "heroMetrics": [
